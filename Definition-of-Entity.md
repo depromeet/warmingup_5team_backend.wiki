@@ -82,7 +82,7 @@ hospital : {
 ## 쉼터
 
 ```json
-hospital : {
+shelter : {
   "name": "새마을 쉼터",
   "location" : {
     "x" : 0.0,
