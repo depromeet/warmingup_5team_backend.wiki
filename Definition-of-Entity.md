@@ -22,8 +22,8 @@ location : {
 cat : {
   "name": "나비",
   "location" : {
-    x : 0.0 (double),
-    y : 0.0 (double)
+    "x" : 0.0 , //(double)
+    "y" : 0.0 //(double)
   },
   "images" : [
     "http://www.naver.com/images/xxx" (url)
@@ -42,8 +42,8 @@ cat : {
 distribution_point : {
   "name": "마포 주민센터 옆",
   "location" : {
-    x : 0.0 (double),
-    y : 0.0 (double)
+    "x" : 0.0 , //(double)
+    "y" : 0.0   //(double)
   },
   "images" : [
     "http://www.naver.com/images/xxx" (url)
@@ -62,8 +62,8 @@ distribution_point : {
 hospital : {
   "name": "새마을 병원",
   "location" : {
-    x : 0.0 (double),
-    y : 0.0 (double)
+    "x" : 0.0 , //(double)
+    "y" : 0.0   //(double)
   },
   "open_time" : "20:22:30.000",
   "close_time" : "20:22:30.000",
