@@ -2,7 +2,7 @@
 
 ```json
 search_word : {
-  "id": 1
+  "id": 1,
   "text": "text",
   "create_at": "2016-08-27T20:22:30.000"
 }
@@ -21,7 +21,7 @@ location : {
 
 ```json
 cat : {
-  "id": 1
+  "id": 1,
   "name": "나비",
   "location" : {
     "x" : 0.0,
@@ -46,7 +46,7 @@ cat : {
 
 ```json
 distribution_point : {
-  "id": 1
+  "id": 1,
   "name": "마포 주민센터 옆",
   "location" : {
     "x" : 0.0,
@@ -71,7 +71,7 @@ distribution_point : {
 
 ```json
 hospital : {
-  "id": 1
+  "id": 1,
   "name": "새마을 병원",
   "location" : {
     "x" : 0.0,
@@ -87,7 +87,7 @@ hospital : {
 
 ```json
 shelter : {
-  "id": 1
+  "id": 1,
   "name": "새마을 쉼터",
   "location" : {
     "x" : 0.0,
