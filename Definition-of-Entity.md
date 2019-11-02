@@ -26,7 +26,7 @@ cat : {
     "y" : 0.0
   },
   "images" : [
-    "http://www.naver.com/images/xxx" (url)
+    "http://www.naver.com/images/xxx"
   ],
   "feature" : [
     "text",
@@ -62,8 +62,8 @@ distribution_point : {
 hospital : {
   "name": "새마을 병원",
   "location" : {
-    "x" : 0.0 , //(double)
-    "y" : 0.0   //(double)
+    "x" : 0.0,
+    "y" : 0.0
   },
   "open_time" : "20:22:30.000",
   "close_time" : "20:22:30.000",
@@ -77,8 +77,8 @@ hospital : {
 hospital : {
   "name": "새마을 쉼터",
   "location" : {
-    x : 0.0 (double),
-    y : 0.0 (double)
+    "x" : 0.0,
+    "y" : 0.0
   },
   "open_time" : "20:22:30.000",
   "close_time" : "20:22:30.000",
