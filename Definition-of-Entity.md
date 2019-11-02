@@ -26,7 +26,9 @@ cat : {
     "y" : 0.0
   },
   "images" : [
-    "http://www.naver.com/images/xxx"
+    "image": { 
+       "url": "http://www.naver.com/images/xxx"
+    }
   ],
   "feature" : [
     "text",
@@ -46,7 +48,9 @@ distribution_point : {
     "y" : 0.0
   },
   "images" : [
-    "http://www.naver.com/images/xxx"
+    "image": { 
+       "url": "http://www.naver.com/images/xxx"
+    }
   ],
   "feature" : [
     "text",
