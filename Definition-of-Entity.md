@@ -30,7 +30,7 @@ cat : {
        "image": { 
        "url": "http://www.naver.com/images/xxx"
        }
-     }
+    }
   ],
   "feature" : [
     "text",
@@ -54,7 +54,7 @@ distribution_point : {
        "image": { 
        "url": "http://www.naver.com/images/xxx"
        }
-     }
+    }
   ],
   "feature" : [
     "text",
