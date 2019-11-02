@@ -11,8 +11,8 @@ search_word : {
 
 ```json
 location : {
-  "x": 0.0 (double),
-  "y": 0.0 (double)
+  "x": 0.0,
+  "y": 0.0
 }
 ```
 ***
@@ -22,8 +22,8 @@ location : {
 cat : {
   "name": "나비",
   "location" : {
-    "x" : 0.0 , //(double)
-    "y" : 0.0 //(double)
+    "x" : 0.0,
+    "y" : 0.0
   },
   "images" : [
     "http://www.naver.com/images/xxx" (url)
@@ -42,11 +42,11 @@ cat : {
 distribution_point : {
   "name": "마포 주민센터 옆",
   "location" : {
-    "x" : 0.0 , //(double)
-    "y" : 0.0   //(double)
+    "x" : 0.0,
+    "y" : 0.0
   },
   "images" : [
-    "http://www.naver.com/images/xxx" (url)
+    "http://www.naver.com/images/xxx"
   ],
   "feature" : [
     "text",
